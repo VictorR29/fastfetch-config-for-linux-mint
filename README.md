@@ -1,0 +1,1 @@
+# Fastfetch Carousel Config\n\nCustom configuration for Fastfetch with a cyclical/random image carousel for Kitty terminal.\n\n## Installation\n1. Copy config.jsonc to ~/.config/fastfetch/\n2. Copy carousel_logic.zsh to ~/.config/fastfetch/\n3. Add 'source ~/.config/fastfetch/carousel_logic.zsh' to your .zshrc

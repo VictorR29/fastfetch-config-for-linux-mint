@@ -1,0 +1,109 @@
+{
+       "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+        "logo": {
+           "type": "kitty-direct",
+           "source": "/home/victor/.config/fastfetch/logos/current_logo",
+           "width": 28,
+           "height": 14,
+           "padding": {
+               "top": 2,
+               "left": 2
+           }
+       },
+       "display": {
+           "separator": " ⚡ ",
+           "color": {
+               "keys": "#BF00FF",
+               "output": "#87fefe"
+           }
+       },
+       "modules": [
+           {
+               "type": "custom",
+               "format": "┌──────────────────────────────────────────────────┐",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "  ＶＩＫＴＨＯＲ   [STATUS: ONLINE]  🏮 ⛩️ ⚡",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "└──────────────────────────────────────────────────┘",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "  システム [SYSTEM INFORMATION]",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "os",
+               "key": "  󰌢 OS",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "uptime",
+               "key": "  󱎫 TIME",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "shell",
+               "key": "  󱆃 SHLL",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "  ────────────────────────────────────────────────"
+           },
+           {
+               "type": "custom",
+               "format": "  情報 [HARDWARE SPECS]",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "cpu",
+               "key": "  󰻠 CPU",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "gpu",
+               "key": "  󰍛 GPU",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "memory",
+               "key": "  󰍛 MEM",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "disk",
+               "key": "  󰋊 DSK",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "  ────────────────────────────────────────────────"
+           },
+           {
+               "type": "custom",
+               "format": "  ⚙ [ENVIRONMENT]",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "terminal",
+               "key": "  󱖔 TERM",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "media",
+               "key": "  󰎈 NOW",
+               "keyColor": "#BF00FF"
+           },
+           {
+               "type": "custom",
+               "format": "  ────────────────────────────────────────────────"
+           }
+       ]
+   }
